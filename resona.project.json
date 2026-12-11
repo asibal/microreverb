@@ -1,0 +1,12 @@
+{
+  "name": "reverb_freeverb",
+  "id": "org.example.reverb-freeverb",
+  "version": "0.1.0",
+  "api": 1,
+  "description": "",
+  "sources": [
+    "src/dsp.cpp",
+    "src/ui.cpp",
+    "src/main.cpp"
+  ]
+}
