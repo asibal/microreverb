@@ -1,4 +1,4 @@
-// dsp.cpp: the algorithm of reverb_freeverb, built from one block.
+// dsp.cpp: the algorithm of Reverb, built from one block.
 //
 // The block (blocks/freeverb.h) is a wet-only reverb core with the common
 // controls: MIX blends its tail with the dry input, DECAY is a 60 dB decay

@@ -1,4 +1,4 @@
-// params.h: the parameters of reverb_freeverb, in one place.
+// params.h: the parameters of Micro Reverb, in one place.
 //
 // Common reverb controls (MIX, DECAY, DAMPING, DIFFUSION, PRE-DELAY, MOD where
 // the algorithm has a use for it), named the same way across the reverb
@@ -24,19 +24,20 @@ enum Param : uint32_t {
 // name (12 characters at most), minimum, maximum, default, unit
 const resona_param kParams[P_COUNT] = {
     {"MIX", 0.0f, 100.0f, 30.0f, "%"},
-    {"DECAY", 0.2f, 10.0f, 2.0f, "s"},
-    {"DAMPING", 0.0f, 100.0f, 50.0f, "%"},
+    {"DECAY", 0.2f, 10.0f, 2.2f, "s"},
+    {"DAMPING", 0.0f, 100.0f, 40.0f, "%"},
     {"DIFFUSION", 0.0f, 100.0f, 70.0f, "%"},
     {"PRE-DELAY", 0.0f, 80.0f, 0.0f, "ms"},
 };
 
-// Movement details for the host's own parameter page: DECAY is on a log scale.
+// Movement details for the host's own parameter page: DECAY is on a log scale,
+// PRE-DELAY moves in whole milliseconds (default 0, so values stay integral).
 const resona_param_ext kExt[P_COUNT] = {
     {0, 0, 0, nullptr},
     {RESONA_PARAM_LOG, 0, 0, nullptr},
     {0, 0, 0, nullptr},
     {0, 0, 0, nullptr},
-    {0, 0, 0, nullptr},
+    {RESONA_PARAM_STEPPED, 1.0f, 0, nullptr},
 };
 
 #endif

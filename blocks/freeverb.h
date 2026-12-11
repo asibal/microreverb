@@ -12,8 +12,8 @@
  * out       out audio
  *
  * param     mix "Mix" MIX % 0 100 30 expose set_mix
- * param     decay "Decay" DECAY s 0.2 10 2 expose set_decay
- * param     damp "Damping" DAMP % 0 100 50 expose set_damping
+ * param     decay "Decay" DECAY s 0.2 10 2.2 expose set_decay
+ * param     damp "Damping" DAMP % 0 100 40 expose set_damping
  * param     diffusion "Diffusion" DIFF % 0 100 70 expose set_diffusion
  * param     predelay "Pre-delay" PRE ms 0 80 0 expose set_predelay
  *
@@ -72,8 +72,8 @@ struct FreeVerb {
     void init()
     {
         clear();
-        set_decay(2.0f);
-        set_damping(50.0f);
+        set_decay(2.2f);
+        set_damping(40.0f);
         set_diffusion(70.0f);
         predelay = 0u;
         mix = 0.3f;

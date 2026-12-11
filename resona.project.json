@@ -1,9 +1,9 @@
 {
-  "name": "reverb_freeverb",
-  "id": "org.example.reverb-freeverb",
+  "name": "Micro Reverb",
+  "id": "org.tonio.reverb",
   "version": "0.1.0",
   "api": 1,
-  "description": "",
+  "description": "Lightweight reverb meant to be used inside RBOX95 Multi FX Box App for the Resona Box",
   "sources": [
     "src/dsp.cpp",
     "src/ui.cpp",

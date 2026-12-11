@@ -20,6 +20,9 @@ static void place_knob(Screen &s, uint32_t i, uint32_t at)
     if (kParams[i].min > 0.0f && kParams[i].max >= 20.0f * kParams[i].min) {
         s.knob[i].log_scale();    // a wide positive range reads better on a log scale
     }
+    if (i == P_PREDELAY) {
+        s.knob[i].step(1.0f).decimals(0);   // whole milliseconds, no decimals
+    }
     s.form.add(&s.knob[i], (int)(at / 4u));
 }
 
